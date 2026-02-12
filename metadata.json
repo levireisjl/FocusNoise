@@ -1,0 +1,5 @@
+{
+  "name": "FocusNoise",
+  "description": "A minimalist white noise and focus timer application designed for students and productivity enthusiasts. Features mixed noise generation, a Pomodoro timer, and daily progress tracking.",
+  "requestFramePermissions": []
+}
